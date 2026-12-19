@@ -52,11 +52,11 @@ gate gate
 bulk source
 number of equations 2954
 Device "mos2d" Region "bulk" has 224 negative "ElementEdgeCouple" values in 224 out of 4255 triangle elements with a minimum length of -1.53492e-06, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "mos2d" Region "bulk signed total volume: 1e-08 unsigned total volume: 1.01508e-08 total volume: 1e-08 signed_element_edge_couple: False
+Device "mos2d" Region "bulk" signed total volume: 1e-08 unsigned total volume: 1.01508e-08 total volume: 1e-08 signed_element_edge_couple: False
 Device "mos2d" Region "gate" has 1 negative "ElementEdgeCouple" values in 1 out of 57 triangle elements with a minimum length of -1.61418e-07, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "mos2d" Region "gate signed total volume: 1e-10 unsigned total volume: 1.00434e-10 total volume: 1e-10 signed_element_edge_couple: False
+Device "mos2d" Region "gate" signed total volume: 1e-10 unsigned total volume: 1.00434e-10 total volume: 1e-10 signed_element_edge_couple: False
 Device "mos2d" Region "oxide" has 130 negative "ElementEdgeCouple" values in 130 out of 1207 triangle elements with a minimum length of -2.70067e-07, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "mos2d" Region "oxide signed total volume: 1e-10 unsigned total volume: 1.02441e-10 total volume: 1e-10 signed_element_edge_couple: False
+Device "mos2d" Region "oxide" signed total volume: 1e-10 unsigned total volume: 1.02441e-10 total volume: 1e-10 signed_element_edge_couple: False
 Iteration: 0
   Device: "mos2d"	RelError: 3.00000e+00	AbsError: 2.62036e-01
     Region: "bulk"	RelError: 1.00000e+00	AbsError: 2.16506e-01
@@ -186,18 +186,18 @@ Iteration: 15
     Region: "oxide"	RelError: 1.40636e-12	AbsError: 5.63687e-13
       Equation: "PotentialEquation"	RelError: 1.40636e-12	AbsError: 5.63687e-13
 Iteration: 16
-  Device: "mos2d"	RelError: 7.11585e-13	AbsError: 1.21002e-15
-    Region: "bulk"	RelError: 7.11288e-13	AbsError: 1.21002e-15
-      Equation: "PotentialEquation"	RelError: 7.11288e-13	AbsError: 1.21002e-15
+  Device: "mos2d"	RelError: 7.30198e-13	AbsError: 1.19256e-15
+    Region: "bulk"	RelError: 7.29901e-13	AbsError: 1.19256e-15
+      Equation: "PotentialEquation"	RelError: 7.29901e-13	AbsError: 1.19256e-15
     Region: "gate"	RelError: 1.69579e-16	AbsError: 1.01082e-16
       Equation: "PotentialEquation"	RelError: 1.69579e-16	AbsError: 1.01082e-16
     Region: "oxide"	RelError: 1.27348e-16	AbsError: 7.59077e-17
       Equation: "PotentialEquation"	RelError: 1.27348e-16	AbsError: 7.59077e-17
 number of equations 2954
 Iteration: 0
-  Device: "mos2d"	RelError: 9.57650e-15	AbsError: 1.24435e-16
-    Region: "bulk"	RelError: 9.21948e-15	AbsError: 1.24435e-16
-      Equation: "PotentialEquation"	RelError: 9.21948e-15	AbsError: 1.24435e-16
+  Device: "mos2d"	RelError: 4.18099e-14	AbsError: 1.24435e-16
+    Region: "bulk"	RelError: 4.14529e-14	AbsError: 1.24435e-16
+      Equation: "PotentialEquation"	RelError: 4.14529e-14	AbsError: 1.24435e-16
     Region: "gate"	RelError: 1.78509e-16	AbsError: 1.06403e-16
       Equation: "PotentialEquation"	RelError: 1.78509e-16	AbsError: 1.06403e-16
     Region: "oxide"	RelError: 1.78509e-16	AbsError: 1.06403e-16
@@ -208,17 +208,17 @@ Warning: Replacing equation with equation of the same name.
 Region: bulk, Equation: PotentialEquation, Variable: Potential
 number of equations 7530
 Iteration: 0
-  Device: "mos2d"	RelError: 5.38196e-14	AbsError: 3.90712e+05
-    Region: "bulk"	RelError: 4.58339e-14	AbsError: 7.13163e+04
-      Equation: "ElectronContinuityEquation"	RelError: 1.08957e-14	AbsError: 4.98123e+04
-      Equation: "HoleContinuityEquation"	RelError: 1.18599e-14	AbsError: 2.15040e+04
-      Equation: "PotentialEquation"	RelError: 2.30783e-14	AbsError: 2.95878e-16
+  Device: "mos2d"	RelError: 6.88506e-14	AbsError: 3.90712e+05
+    Region: "bulk"	RelError: 6.08649e-14	AbsError: 7.13163e+04
+      Equation: "ElectronContinuityEquation"	RelError: 1.34427e-14	AbsError: 4.98123e+04
+      Equation: "HoleContinuityEquation"	RelError: 1.44434e-14	AbsError: 2.15040e+04
+      Equation: "PotentialEquation"	RelError: 3.29789e-14	AbsError: 2.96024e-16
     Region: "gate"	RelError: 7.87140e-15	AbsError: 3.90712e+05
       Equation: "ElectronContinuityEquation"	RelError: 3.90712e-15	AbsError: 3.90712e+05
       Equation: "HoleContinuityEquation"	RelError: 3.82543e-15	AbsError: 3.82543e-15
       Equation: "PotentialEquation"	RelError: 1.38849e-16	AbsError: 8.27644e-17
-    Region: "oxide"	RelError: 1.14245e-16	AbsError: 4.74476e-17
-      Equation: "PotentialEquation"	RelError: 1.14245e-16	AbsError: 4.74476e-17
+    Region: "oxide"	RelError: 1.14248e-16	AbsError: 4.74481e-17
+      Equation: "PotentialEquation"	RelError: 1.14248e-16	AbsError: 4.74481e-17
 gate last end 0.000000e+00 5.000000e-01
 setting to last bias 5.000000e-01
 setting next bias 5.000000e-01
@@ -263,103 +263,103 @@ Iteration: 3
   Device: "mos2d"	RelError: 1.45004e-01	AbsError: 2.21996e+10
     Region: "bulk"	RelError: 5.06175e-06	AbsError: 2.21996e+10
       Equation: "ElectronContinuityEquation"	RelError: 1.81697e-07	AbsError: 2.21996e+10
-      Equation: "HoleContinuityEquation"	RelError: 4.87675e-06	AbsError: 2.93751e+03
+      Equation: "HoleContinuityEquation"	RelError: 4.87675e-06	AbsError: 2.93752e+03
       Equation: "PotentialEquation"	RelError: 3.29696e-09	AbsError: 1.38735e-09
     Region: "gate"	RelError: 7.24999e-02	AbsError: 1.23256e+08
       Equation: "ElectronContinuityEquation"	RelError: 1.23530e-12	AbsError: 1.23256e+08
-      Equation: "HoleContinuityEquation"	RelError: 4.57882e-11	AbsError: 4.58902e-11
+      Equation: "HoleContinuityEquation"	RelError: 4.57686e-11	AbsError: 4.58706e-11
       Equation: "PotentialEquation"	RelError: 7.24999e-02	AbsError: 6.38656e-02
     Region: "oxide"	RelError: 7.24992e-02	AbsError: 6.38640e-02
       Equation: "PotentialEquation"	RelError: 7.24992e-02	AbsError: 6.38640e-02
 Iteration: 4
-  Device: "mos2d"	RelError: 1.23105e-01	AbsError: 1.15152e+07
-    Region: "bulk"	RelError: 2.63697e-12	AbsError: 6.45492e+05
-      Equation: "ElectronContinuityEquation"	RelError: 1.20483e-12	AbsError: 6.45018e+05
-      Equation: "HoleContinuityEquation"	RelError: 1.27757e-12	AbsError: 4.74577e+02
-      Equation: "PotentialEquation"	RelError: 1.54570e-13	AbsError: 3.11468e-14
-    Region: "gate"	RelError: 6.15528e-02	AbsError: 1.15152e+07
-      Equation: "ElectronContinuityEquation"	RelError: 1.15409e-13	AbsError: 1.15152e+07
-      Equation: "HoleContinuityEquation"	RelError: 1.12152e-13	AbsError: 1.12402e-13
+  Device: "mos2d"	RelError: 1.23105e-01	AbsError: 1.15149e+07
+    Region: "bulk"	RelError: 2.62117e-12	AbsError: 6.44369e+05
+      Equation: "ElectronContinuityEquation"	RelError: 1.20270e-12	AbsError: 6.43895e+05
+      Equation: "HoleContinuityEquation"	RelError: 1.27504e-12	AbsError: 4.74583e+02
+      Equation: "PotentialEquation"	RelError: 1.43435e-13	AbsError: 3.11186e-14
+    Region: "gate"	RelError: 6.15528e-02	AbsError: 1.15149e+07
+      Equation: "ElectronContinuityEquation"	RelError: 1.15406e-13	AbsError: 1.15149e+07
+      Equation: "HoleContinuityEquation"	RelError: 1.55046e-13	AbsError: 1.55391e-13
       Equation: "PotentialEquation"	RelError: 6.15528e-02	AbsError: 5.77787e-02
     Region: "oxide"	RelError: 6.15519e-02	AbsError: 5.77769e-02
       Equation: "PotentialEquation"	RelError: 6.15519e-02	AbsError: 5.77769e-02
 Iteration: 5
-  Device: "mos2d"	RelError: 1.02452e-01	AbsError: 1.20522e+07
-    Region: "bulk"	RelError: 2.59441e-12	AbsError: 6.75321e+05
-      Equation: "ElectronContinuityEquation"	RelError: 1.25830e-12	AbsError: 6.74729e+05
-      Equation: "HoleContinuityEquation"	RelError: 1.25928e-12	AbsError: 5.92759e+02
-      Equation: "PotentialEquation"	RelError: 7.68331e-14	AbsError: 3.25811e-14
-    Region: "gate"	RelError: 5.12265e-02	AbsError: 1.20522e+07
-      Equation: "ElectronContinuityEquation"	RelError: 1.20790e-13	AbsError: 1.20522e+07
-      Equation: "HoleContinuityEquation"	RelError: 1.38653e-13	AbsError: 1.38962e-13
+  Device: "mos2d"	RelError: 1.02452e-01	AbsError: 1.20524e+07
+    Region: "bulk"	RelError: 2.59604e-12	AbsError: 6.75671e+05
+      Equation: "ElectronContinuityEquation"	RelError: 1.25904e-12	AbsError: 6.75078e+05
+      Equation: "HoleContinuityEquation"	RelError: 1.26019e-12	AbsError: 5.92755e+02
+      Equation: "PotentialEquation"	RelError: 7.68162e-14	AbsError: 3.25739e-14
+    Region: "gate"	RelError: 5.12265e-02	AbsError: 1.20524e+07
+      Equation: "ElectronContinuityEquation"	RelError: 1.20792e-13	AbsError: 1.20524e+07
+      Equation: "HoleContinuityEquation"	RelError: 1.09266e-13	AbsError: 1.09510e-13
       Equation: "PotentialEquation"	RelError: 5.12265e-02	AbsError: 5.06818e-02
     Region: "oxide"	RelError: 5.12252e-02	AbsError: 5.06796e-02
       Equation: "PotentialEquation"	RelError: 5.12252e-02	AbsError: 5.06796e-02
 Iteration: 6
-  Device: "mos2d"	RelError: 8.19991e-02	AbsError: 1.23980e+07
-    Region: "bulk"	RelError: 2.66965e-12	AbsError: 6.94484e+05
-      Equation: "ElectronContinuityEquation"	RelError: 1.29535e-12	AbsError: 6.93855e+05
-      Equation: "HoleContinuityEquation"	RelError: 1.29524e-12	AbsError: 6.28432e+02
-      Equation: "PotentialEquation"	RelError: 7.90615e-14	AbsError: 3.35261e-14
-    Region: "gate"	RelError: 4.10004e-02	AbsError: 1.23980e+07
-      Equation: "ElectronContinuityEquation"	RelError: 1.24256e-13	AbsError: 1.23980e+07
-      Equation: "HoleContinuityEquation"	RelError: 1.36856e-13	AbsError: 1.37160e-13
+  Device: "mos2d"	RelError: 8.19991e-02	AbsError: 1.23984e+07
+    Region: "bulk"	RelError: 2.67061e-12	AbsError: 6.94879e+05
+      Equation: "ElectronContinuityEquation"	RelError: 1.29599e-12	AbsError: 6.94251e+05
+      Equation: "HoleContinuityEquation"	RelError: 1.29554e-12	AbsError: 6.28448e+02
+      Equation: "PotentialEquation"	RelError: 7.90746e-14	AbsError: 3.35316e-14
+    Region: "gate"	RelError: 4.10004e-02	AbsError: 1.23984e+07
+      Equation: "ElectronContinuityEquation"	RelError: 1.24260e-13	AbsError: 1.23984e+07
+      Equation: "HoleContinuityEquation"	RelError: 1.04818e-13	AbsError: 1.05051e-13
       Equation: "PotentialEquation"	RelError: 4.10004e-02	AbsError: 4.22987e-02
     Region: "oxide"	RelError: 4.09987e-02	AbsError: 4.22961e-02
       Equation: "PotentialEquation"	RelError: 4.09987e-02	AbsError: 4.22961e-02
 Iteration: 7
-  Device: "mos2d"	RelError: 6.08034e-02	AbsError: 1.22704e+07
-    Region: "bulk"	RelError: 2.64475e-12	AbsError: 6.88672e+05
-      Equation: "ElectronContinuityEquation"	RelError: 1.28317e-12	AbsError: 6.88064e+05
-      Equation: "HoleContinuityEquation"	RelError: 1.28325e-12	AbsError: 6.08443e+02
-      Equation: "PotentialEquation"	RelError: 7.83351e-14	AbsError: 3.32180e-14
-    Region: "gate"	RelError: 3.04028e-02	AbsError: 1.22704e+07
-      Equation: "ElectronContinuityEquation"	RelError: 1.22977e-13	AbsError: 1.22704e+07
-      Equation: "HoleContinuityEquation"	RelError: 8.72512e-14	AbsError: 8.72514e-14
+  Device: "mos2d"	RelError: 6.08034e-02	AbsError: 1.22703e+07
+    Region: "bulk"	RelError: 2.64431e-12	AbsError: 6.88435e+05
+      Equation: "ElectronContinuityEquation"	RelError: 1.28296e-12	AbsError: 6.87827e+05
+      Equation: "HoleContinuityEquation"	RelError: 1.28301e-12	AbsError: 6.08448e+02
+      Equation: "PotentialEquation"	RelError: 7.83364e-14	AbsError: 3.32186e-14
+    Region: "gate"	RelError: 3.04028e-02	AbsError: 1.22703e+07
+      Equation: "ElectronContinuityEquation"	RelError: 1.22976e-13	AbsError: 1.22703e+07
+      Equation: "HoleContinuityEquation"	RelError: 1.17140e-13	AbsError: 1.17401e-13
       Equation: "PotentialEquation"	RelError: 3.04028e-02	AbsError: 3.23490e-02
     Region: "oxide"	RelError: 3.04006e-02	AbsError: 3.23460e-02
       Equation: "PotentialEquation"	RelError: 3.04006e-02	AbsError: 3.23460e-02
 Iteration: 8
-  Device: "mos2d"	RelError: 3.84586e-02	AbsError: 1.10778e+07
-    Region: "bulk"	RelError: 2.44616e-12	AbsError: 6.20609e+05
-      Equation: "ElectronContinuityEquation"	RelError: 1.15787e-12	AbsError: 6.19980e+05
-      Equation: "HoleContinuityEquation"	RelError: 1.15726e-12	AbsError: 6.29018e+02
-      Equation: "PotentialEquation"	RelError: 1.31026e-13	AbsError: 2.99908e-14
-    Region: "gate"	RelError: 1.92306e-02	AbsError: 1.10778e+07
-      Equation: "ElectronContinuityEquation"	RelError: 1.11024e-13	AbsError: 1.10778e+07
-      Equation: "HoleContinuityEquation"	RelError: 9.64256e-14	AbsError: 9.66404e-14
+  Device: "mos2d"	RelError: 3.84586e-02	AbsError: 1.10777e+07
+    Region: "bulk"	RelError: 2.45046e-12	AbsError: 6.20610e+05
+      Equation: "ElectronContinuityEquation"	RelError: 1.15779e-12	AbsError: 6.19981e+05
+      Equation: "HoleContinuityEquation"	RelError: 1.15722e-12	AbsError: 6.28936e+02
+      Equation: "PotentialEquation"	RelError: 1.35446e-13	AbsError: 2.99910e-14
+    Region: "gate"	RelError: 1.92306e-02	AbsError: 1.10777e+07
+      Equation: "ElectronContinuityEquation"	RelError: 1.11024e-13	AbsError: 1.10777e+07
+      Equation: "HoleContinuityEquation"	RelError: 8.91371e-14	AbsError: 8.93357e-14
       Equation: "PotentialEquation"	RelError: 1.92306e-02	AbsError: 2.08628e-02
     Region: "oxide"	RelError: 1.92279e-02	AbsError: 2.08595e-02
       Equation: "PotentialEquation"	RelError: 1.92279e-02	AbsError: 2.08595e-02
 Iteration: 9
-  Device: "mos2d"	RelError: 2.04284e-02	AbsError: 7.96165e+06
-    Region: "bulk"	RelError: 1.85154e-12	AbsError: 4.46478e+05
-      Equation: "ElectronContinuityEquation"	RelError: 8.31339e-13	AbsError: 4.45753e+05
-      Equation: "HoleContinuityEquation"	RelError: 8.30589e-13	AbsError: 7.24925e+02
-      Equation: "PotentialEquation"	RelError: 1.89615e-13	AbsError: 2.15393e-14
-    Region: "gate"	RelError: 1.02160e-02	AbsError: 7.96165e+06
-      Equation: "ElectronContinuityEquation"	RelError: 7.97938e-14	AbsError: 7.96165e+06
-      Equation: "HoleContinuityEquation"	RelError: 8.14224e-14	AbsError: 8.16037e-14
+  Device: "mos2d"	RelError: 2.04284e-02	AbsError: 7.96168e+06
+    Region: "bulk"	RelError: 1.85272e-12	AbsError: 4.46484e+05
+      Equation: "ElectronContinuityEquation"	RelError: 8.31352e-13	AbsError: 4.45759e+05
+      Equation: "HoleContinuityEquation"	RelError: 8.30663e-13	AbsError: 7.25002e+02
+      Equation: "PotentialEquation"	RelError: 1.90707e-13	AbsError: 2.15403e-14
+    Region: "gate"	RelError: 1.02160e-02	AbsError: 7.96168e+06
+      Equation: "ElectronContinuityEquation"	RelError: 7.97941e-14	AbsError: 7.96168e+06
+      Equation: "HoleContinuityEquation"	RelError: 7.90750e-14	AbsError: 7.92511e-14
       Equation: "PotentialEquation"	RelError: 1.02160e-02	AbsError: 1.11974e-02
     Region: "oxide"	RelError: 1.02124e-02	AbsError: 1.11933e-02
       Equation: "PotentialEquation"	RelError: 1.02124e-02	AbsError: 1.11933e-02
 Iteration: 10
-  Device: "mos2d"	RelError: 1.62464e-12	AbsError: 3.50702e+06
-    Region: "bulk"	RelError: 8.38152e-13	AbsError: 1.96972e+05
-      Equation: "ElectronContinuityEquation"	RelError: 3.66596e-13	AbsError: 1.96364e+05
-      Equation: "HoleContinuityEquation"	RelError: 3.67041e-13	AbsError: 6.08628e+02
-      Equation: "PotentialEquation"	RelError: 1.04515e-13	AbsError: 9.49015e-15
-    Region: "gate"	RelError: 4.26970e-13	AbsError: 3.50702e+06
+  Device: "mos2d"	RelError: 1.66271e-12	AbsError: 3.50702e+06
+    Region: "bulk"	RelError: 8.76486e-13	AbsError: 1.96969e+05
+      Equation: "ElectronContinuityEquation"	RelError: 3.66579e-13	AbsError: 1.96360e+05
+      Equation: "HoleContinuityEquation"	RelError: 3.67395e-13	AbsError: 6.08861e+02
+      Equation: "PotentialEquation"	RelError: 1.42511e-13	AbsError: 9.49001e-15
+    Region: "gate"	RelError: 4.26715e-13	AbsError: 3.50702e+06
       Equation: "ElectronContinuityEquation"	RelError: 3.51483e-14	AbsError: 3.50702e+06
-      Equation: "HoleContinuityEquation"	RelError: 3.23074e-14	AbsError: 3.23794e-14
+      Equation: "HoleContinuityEquation"	RelError: 3.20524e-14	AbsError: 3.21238e-14
       Equation: "PotentialEquation"	RelError: 3.59514e-13	AbsError: 3.94034e-13
     Region: "oxide"	RelError: 3.59514e-13	AbsError: 3.94034e-13
       Equation: "PotentialEquation"	RelError: 3.59514e-13	AbsError: 3.94034e-13
 Succeeded
-body	0.0	-2.471127145395739e-29	4.3422202045092565e-15	4.342220204509232e-15
-drain	0.0	1.9990109022487204e-13	4.094577115448672e-31	1.9990109022487204e-13
-gate	0.5	0.0	0.0	0.0
-source	0.0	-3.0648516332016646e-13	-4.874940276893264e-32	-3.0648516332016646e-13
+body	0.0	-3.1913188186149767e-29	4.4136823971864644e-15	4.413682397186433e-15
+drain	0.0	1.9990109022487204e-13	4.34408607728363e-31	1.9990109022487204e-13
+gate	0.5	0.0	-1.3438043710537268e-34	-1.3438043710537268e-34
+source	0.0	-3.0648516332016646e-13	-4.751232518938208e-32	-3.0648516332016646e-13
 drain last end 0.000000e+00 5.000000e-01
 number of equations 7530
 Iteration: 0
@@ -435,34 +435,34 @@ Iteration: 5
     Region: "oxide"	RelError: 5.72931e-08	AbsError: 2.70782e-08
       Equation: "PotentialEquation"	RelError: 5.72931e-08	AbsError: 2.70782e-08
 Iteration: 6
-  Device: "mos2d"	RelError: 5.23867e-09	AbsError: 2.10244e+06
-    Region: "bulk"	RelError: 5.23861e-09	AbsError: 2.10244e+06
-      Equation: "ElectronContinuityEquation"	RelError: 4.46954e-11	AbsError: 2.10165e+06
-      Equation: "HoleContinuityEquation"	RelError: 5.17128e-09	AbsError: 7.93122e+02
-      Equation: "PotentialEquation"	RelError: 2.26336e-11	AbsError: 2.13649e-13
-    Region: "gate"	RelError: 4.40952e-16	AbsError: 9.51607e+03
-      Equation: "ElectronContinuityEquation"	RelError: 9.53227e-17	AbsError: 9.51607e+03
-      Equation: "HoleContinuityEquation"	RelError: 2.44338e-16	AbsError: 2.44768e-16
+  Device: "mos2d"	RelError: 5.23868e-09	AbsError: 2.10237e+06
+    Region: "bulk"	RelError: 5.23862e-09	AbsError: 2.10237e+06
+      Equation: "ElectronContinuityEquation"	RelError: 4.46953e-11	AbsError: 2.10157e+06
+      Equation: "HoleContinuityEquation"	RelError: 5.17128e-09	AbsError: 7.93100e+02
+      Equation: "PotentialEquation"	RelError: 2.26386e-11	AbsError: 2.13649e-13
+    Region: "gate"	RelError: 4.40958e-16	AbsError: 9.51636e+03
+      Equation: "ElectronContinuityEquation"	RelError: 9.53256e-17	AbsError: 9.51636e+03
+      Equation: "HoleContinuityEquation"	RelError: 2.44342e-16	AbsError: 2.44772e-16
       Equation: "PotentialEquation"	RelError: 1.01291e-16	AbsError: 1.11022e-16
-    Region: "oxide"	RelError: 6.17165e-14	AbsError: 2.93355e-14
-      Equation: "PotentialEquation"	RelError: 6.17165e-14	AbsError: 2.93355e-14
+    Region: "oxide"	RelError: 6.17183e-14	AbsError: 2.93364e-14
+      Equation: "PotentialEquation"	RelError: 6.17183e-14	AbsError: 2.93364e-14
 Iteration: 7
-  Device: "mos2d"	RelError: 6.97742e-14	AbsError: 8.11410e+03
-    Region: "bulk"	RelError: 6.93711e-14	AbsError: 1.84923e+03
-      Equation: "ElectronContinuityEquation"	RelError: 3.60418e-14	AbsError: 1.23323e+03
-      Equation: "HoleContinuityEquation"	RelError: 1.99007e-14	AbsError: 6.15991e+02
-      Equation: "PotentialEquation"	RelError: 1.34286e-14	AbsError: 8.47925e-16
+  Device: "mos2d"	RelError: 7.93909e-14	AbsError: 8.11410e+03
+    Region: "bulk"	RelError: 7.89880e-14	AbsError: 1.85091e+03
+      Equation: "ElectronContinuityEquation"	RelError: 3.32612e-14	AbsError: 1.23496e+03
+      Equation: "HoleContinuityEquation"	RelError: 1.90260e-14	AbsError: 6.15954e+02
+      Equation: "PotentialEquation"	RelError: 2.67009e-14	AbsError: 8.47981e-16
     Region: "gate"	RelError: 2.92244e-16	AbsError: 8.11410e+03
       Equation: "ElectronContinuityEquation"	RelError: 8.11410e-17	AbsError: 8.11410e+03
       Equation: "HoleContinuityEquation"	RelError: 1.09812e-16	AbsError: 1.09970e-16
       Equation: "PotentialEquation"	RelError: 1.01291e-16	AbsError: 1.11022e-16
-    Region: "oxide"	RelError: 1.10874e-16	AbsError: 1.01451e-16
-      Equation: "PotentialEquation"	RelError: 1.10874e-16	AbsError: 1.01451e-16
+    Region: "oxide"	RelError: 1.10671e-16	AbsError: 1.01451e-16
+      Equation: "PotentialEquation"	RelError: 1.10671e-16	AbsError: 1.01451e-16
 Succeeded
-body	0.0	-3.5327316781436914e-15	-4.379036701108938e-14	-4.732309868923307e-14
-drain	0.1	0.43758702973647967	7.508255453019036e-17	0.4375870297364797
+body	0.0	-3.532731678143693e-15	-4.379036701108938e-14	-4.732309868923308e-14
+drain	0.1	0.43758702973648034	7.508255453019036e-17	0.4375870297364804
 gate	0.5	-2.1605240168889768e-12	-1.0802620084444884e-32	-2.1605240168889768e-12
-source	0.0	-0.4375870297363286	-1.9409706063251546e-18	-0.4375870297363286
+source	0.0	-0.4375870297363331	-1.940970606325141e-18	-0.4375870297363331
 drain last end 1.000000e-01 5.000000e-01
 number of equations 7530
 Iteration: 0
@@ -538,34 +538,34 @@ Iteration: 5
     Region: "oxide"	RelError: 3.28953e-08	AbsError: 1.67463e-08
       Equation: "PotentialEquation"	RelError: 3.28953e-08	AbsError: 1.67463e-08
 Iteration: 6
-  Device: "mos2d"	RelError: 1.99209e-09	AbsError: 2.15589e+06
-    Region: "bulk"	RelError: 1.99203e-09	AbsError: 2.15589e+06
-      Equation: "ElectronContinuityEquation"	RelError: 6.36433e-11	AbsError: 2.15522e+06
-      Equation: "HoleContinuityEquation"	RelError: 1.78857e-09	AbsError: 6.69964e+02
-      Equation: "PotentialEquation"	RelError: 1.39824e-10	AbsError: 2.68417e-13
-    Region: "gate"	RelError: 3.55725e-16	AbsError: 1.11825e+04
+  Device: "mos2d"	RelError: 1.99215e-09	AbsError: 2.15577e+06
+    Region: "bulk"	RelError: 1.99209e-09	AbsError: 2.15577e+06
+      Equation: "ElectronContinuityEquation"	RelError: 6.36443e-11	AbsError: 2.15510e+06
+      Equation: "HoleContinuityEquation"	RelError: 1.78857e-09	AbsError: 6.69907e+02
+      Equation: "PotentialEquation"	RelError: 1.39883e-10	AbsError: 2.68422e-13
+    Region: "gate"	RelError: 3.55726e-16	AbsError: 1.11825e+04
       Equation: "ElectronContinuityEquation"	RelError: 1.11985e-16	AbsError: 1.11825e+04
-      Equation: "HoleContinuityEquation"	RelError: 1.42435e-16	AbsError: 1.42662e-16
+      Equation: "HoleContinuityEquation"	RelError: 1.42435e-16	AbsError: 1.42663e-16
       Equation: "PotentialEquation"	RelError: 1.01306e-16	AbsError: 1.11039e-16
-    Region: "oxide"	RelError: 5.53287e-14	AbsError: 2.94370e-14
-      Equation: "PotentialEquation"	RelError: 5.53287e-14	AbsError: 2.94370e-14
+    Region: "oxide"	RelError: 5.53302e-14	AbsError: 2.94379e-14
+      Equation: "PotentialEquation"	RelError: 5.53302e-14	AbsError: 2.94379e-14
 Iteration: 7
-  Device: "mos2d"	RelError: 7.30093e-14	AbsError: 7.78352e+03
-    Region: "bulk"	RelError: 7.25858e-14	AbsError: 2.24018e+03
-      Equation: "ElectronContinuityEquation"	RelError: 2.72193e-14	AbsError: 1.71161e+03
-      Equation: "HoleContinuityEquation"	RelError: 1.51970e-14	AbsError: 5.28561e+02
-      Equation: "PotentialEquation"	RelError: 3.01695e-14	AbsError: 2.60653e-16
+  Device: "mos2d"	RelError: 5.22173e-14	AbsError: 7.78352e+03
+    Region: "bulk"	RelError: 5.17932e-14	AbsError: 2.24418e+03
+      Equation: "ElectronContinuityEquation"	RelError: 2.72275e-14	AbsError: 1.71553e+03
+      Equation: "HoleContinuityEquation"	RelError: 1.76926e-14	AbsError: 5.28644e+02
+      Equation: "PotentialEquation"	RelError: 6.87308e-15	AbsError: 2.60700e-16
     Region: "gate"	RelError: 2.96493e-16	AbsError: 7.78352e+03
       Equation: "ElectronContinuityEquation"	RelError: 7.78352e-17	AbsError: 7.78352e+03
       Equation: "HoleContinuityEquation"	RelError: 1.17367e-16	AbsError: 1.17367e-16
       Equation: "PotentialEquation"	RelError: 1.01291e-16	AbsError: 1.11022e-16
-    Region: "oxide"	RelError: 1.27008e-16	AbsError: 1.06532e-16
-      Equation: "PotentialEquation"	RelError: 1.27008e-16	AbsError: 1.06532e-16
+    Region: "oxide"	RelError: 1.27657e-16	AbsError: 1.06532e-16
+      Equation: "PotentialEquation"	RelError: 1.27657e-16	AbsError: 1.06532e-16
 Succeeded
-body	0.0	-4.001262122385403e-15	-5.669340440407702e-14	-6.069466652646242e-14
+body	0.0	-4.0012621223853965e-15	-5.6617372368574333e-14	-6.061863449095973e-14
 drain	0.2	0.9390941752586466	7.909356812408657e-17	0.9390941752586467
 gate	0.5	-2.1605240168889768e-12	-1.0802620084444884e-32	-2.1605240168889768e-12
-source	0.0	-0.9390941752585263	-4.434214910161492e-18	-0.9390941752585263
+source	0.0	-0.9390941752585263	-4.434214910161455e-18	-0.9390941752585263
 drain last end 2.000000e-01 5.000000e-01
 number of equations 7530
 Iteration: 0
@@ -641,34 +641,34 @@ Iteration: 5
     Region: "oxide"	RelError: 2.50811e-08	AbsError: 1.73480e-08
       Equation: "PotentialEquation"	RelError: 2.50811e-08	AbsError: 1.73480e-08
 Iteration: 6
-  Device: "mos2d"	RelError: 1.37565e-10	AbsError: 9.73139e+05
-    Region: "bulk"	RelError: 1.37562e-10	AbsError: 9.73139e+05
-      Equation: "ElectronContinuityEquation"	RelError: 1.23728e-11	AbsError: 9.72516e+05
+  Device: "mos2d"	RelError: 1.37563e-10	AbsError: 9.72945e+05
+    Region: "bulk"	RelError: 1.37560e-10	AbsError: 9.72945e+05
+      Equation: "ElectronContinuityEquation"	RelError: 1.23722e-11	AbsError: 9.72322e+05
       Equation: "HoleContinuityEquation"	RelError: 1.25028e-10	AbsError: 6.22411e+02
-      Equation: "PotentialEquation"	RelError: 1.60865e-13	AbsError: 3.92723e-14
+      Equation: "PotentialEquation"	RelError: 1.59820e-13	AbsError: 3.92811e-14
     Region: "gate"	RelError: 3.49275e-16	AbsError: 7.89697e+03
       Equation: "ElectronContinuityEquation"	RelError: 7.89697e-17	AbsError: 7.89697e+03
       Equation: "HoleContinuityEquation"	RelError: 1.69015e-16	AbsError: 1.69015e-16
       Equation: "PotentialEquation"	RelError: 1.01291e-16	AbsError: 1.11022e-16
-    Region: "oxide"	RelError: 2.90672e-15	AbsError: 1.99953e-15
-      Equation: "PotentialEquation"	RelError: 2.90672e-15	AbsError: 1.99953e-15
+    Region: "oxide"	RelError: 2.90961e-15	AbsError: 2.00151e-15
+      Equation: "PotentialEquation"	RelError: 2.90961e-15	AbsError: 2.00151e-15
 Iteration: 7
-  Device: "mos2d"	RelError: 2.21877e-13	AbsError: 7.89697e+03
-    Region: "bulk"	RelError: 2.21473e-13	AbsError: 1.54060e+03
-      Equation: "ElectronContinuityEquation"	RelError: 4.77098e-14	AbsError: 1.11921e+03
-      Equation: "HoleContinuityEquation"	RelError: 4.75887e-14	AbsError: 4.21393e+02
-      Equation: "PotentialEquation"	RelError: 1.26174e-13	AbsError: 1.27363e-15
+  Device: "mos2d"	RelError: 1.89896e-13	AbsError: 7.89697e+03
+    Region: "bulk"	RelError: 1.89495e-13	AbsError: 1.49432e+03
+      Equation: "ElectronContinuityEquation"	RelError: 4.87195e-14	AbsError: 1.07287e+03
+      Equation: "HoleContinuityEquation"	RelError: 2.36545e-14	AbsError: 4.21443e+02
+      Equation: "PotentialEquation"	RelError: 1.17121e-13	AbsError: 1.27364e-15
     Region: "gate"	RelError: 2.90025e-16	AbsError: 7.89697e+03
       Equation: "ElectronContinuityEquation"	RelError: 7.89697e-17	AbsError: 7.89697e+03
       Equation: "HoleContinuityEquation"	RelError: 1.09765e-16	AbsError: 1.09765e-16
       Equation: "PotentialEquation"	RelError: 1.01291e-16	AbsError: 1.11022e-16
-    Region: "oxide"	RelError: 1.13821e-16	AbsError: 1.08380e-16
-      Equation: "PotentialEquation"	RelError: 1.13821e-16	AbsError: 1.08380e-16
+    Region: "oxide"	RelError: 1.10916e-16	AbsError: 1.08744e-16
+      Equation: "PotentialEquation"	RelError: 1.10916e-16	AbsError: 1.08744e-16
 Succeeded
-body	0.0	-4.309689539006808e-15	-9.796882997387141e-14	-1.0227851951287821e-13
-drain	0.30000000000000004	1.5344300393346169	8.183173509962163e-17	1.5344300393346169
+body	0.0	-4.309689539006805e-15	-9.796882997387141e-14	-1.0227851951287821e-13
+drain	0.30000000000000004	1.534430039334617	8.183173509962163e-17	1.534430039334617
 gate	0.5	0.0	0.0	0.0
-source	0.0	-1.5344300393346564	-7.50669475885435e-18	-1.5344300393346564
+source	0.0	-1.5344300393346564	-7.506694758854408e-18	-1.5344300393346564
 drain last end 3.000000e-01 5.000000e-01
 number of equations 7530
 Iteration: 0
@@ -744,22 +744,22 @@ Iteration: 5
     Region: "oxide"	RelError: 4.10599e-08	AbsError: 3.02763e-08
       Equation: "PotentialEquation"	RelError: 4.10599e-08	AbsError: 3.02763e-08
 Iteration: 6
-  Device: "mos2d"	RelError: 3.10528e-11	AbsError: 1.68717e+06
-    Region: "bulk"	RelError: 3.10405e-11	AbsError: 1.68717e+06
-      Equation: "ElectronContinuityEquation"	RelError: 7.59017e-12	AbsError: 1.68654e+06
-      Equation: "HoleContinuityEquation"	RelError: 2.03642e-11	AbsError: 6.34525e+02
-      Equation: "PotentialEquation"	RelError: 3.08615e-12	AbsError: 8.76425e-14
-    Region: "gate"	RelError: 4.72208e-16	AbsError: 8.81482e+03
-      Equation: "ElectronContinuityEquation"	RelError: 8.82641e-17	AbsError: 8.81482e+03
-      Equation: "HoleContinuityEquation"	RelError: 2.82653e-16	AbsError: 2.83090e-16
+  Device: "mos2d"	RelError: 3.10561e-11	AbsError: 1.68717e+06
+    Region: "bulk"	RelError: 3.10437e-11	AbsError: 1.68717e+06
+      Equation: "ElectronContinuityEquation"	RelError: 7.59023e-12	AbsError: 1.68654e+06
+      Equation: "HoleContinuityEquation"	RelError: 2.03644e-11	AbsError: 6.34517e+02
+      Equation: "PotentialEquation"	RelError: 3.08915e-12	AbsError: 8.76426e-14
+    Region: "gate"	RelError: 4.72211e-16	AbsError: 8.81496e+03
+      Equation: "ElectronContinuityEquation"	RelError: 8.82655e-17	AbsError: 8.81496e+03
+      Equation: "HoleContinuityEquation"	RelError: 2.82654e-16	AbsError: 2.83091e-16
       Equation: "PotentialEquation"	RelError: 1.01291e-16	AbsError: 1.11022e-16
-    Region: "oxide"	RelError: 1.18363e-14	AbsError: 7.91395e-15
-      Equation: "PotentialEquation"	RelError: 1.18363e-14	AbsError: 7.91395e-15
+    Region: "oxide"	RelError: 1.18372e-14	AbsError: 7.91459e-15
+      Equation: "PotentialEquation"	RelError: 1.18372e-14	AbsError: 7.91459e-15
 Succeeded
-body	0.0	-4.5585062440659105e-15	-1.1151652044437857e-13	-1.1607502668844449e-13
+body	0.0	-4.558506244065908e-15	-1.1151652044437857e-13	-1.1607502668844449e-13
 drain	0.4	2.2279855137540743	8.488007901222876e-17	2.2279855137540743
 gate	0.5	-2.1605240168889768e-12	-1.0802620084444884e-32	-2.1605240168889768e-12
-source	0.0	-2.2279855137540423	-1.1061395375958414e-17	-2.2279855137540423
+source	0.0	-2.2279855137540423	-1.106139537595846e-17	-2.2279855137540423
 drain last end 4.000000e-01 5.000000e-01
 setting to last bias 5.000000e-01
 setting next bias 5.000000e-01
@@ -837,19 +837,19 @@ Iteration: 5
     Region: "oxide"	RelError: 3.86981e-08	AbsError: 2.88457e-08
       Equation: "PotentialEquation"	RelError: 3.86981e-08	AbsError: 2.88457e-08
 Iteration: 6
-  Device: "mos2d"	RelError: 4.43387e-11	AbsError: 2.61699e+06
-    Region: "bulk"	RelError: 4.43243e-11	AbsError: 2.61699e+06
+  Device: "mos2d"	RelError: 4.43365e-11	AbsError: 2.61700e+06
+    Region: "bulk"	RelError: 4.43222e-11	AbsError: 2.61700e+06
       Equation: "ElectronContinuityEquation"	RelError: 1.52949e-11	AbsError: 2.61644e+06
-      Equation: "HoleContinuityEquation"	RelError: 2.76236e-11	AbsError: 5.56739e+02
-      Equation: "PotentialEquation"	RelError: 1.40586e-12	AbsError: 1.42184e-13
-    Region: "gate"	RelError: 4.36607e-16	AbsError: 9.05946e+03
-      Equation: "ElectronContinuityEquation"	RelError: 9.07206e-17	AbsError: 9.05946e+03
+      Equation: "HoleContinuityEquation"	RelError: 2.76237e-11	AbsError: 5.56714e+02
+      Equation: "PotentialEquation"	RelError: 1.40359e-12	AbsError: 1.42183e-13
+    Region: "gate"	RelError: 4.36604e-16	AbsError: 9.05916e+03
+      Equation: "ElectronContinuityEquation"	RelError: 9.07175e-17	AbsError: 9.05916e+03
       Equation: "HoleContinuityEquation"	RelError: 2.44587e-16	AbsError: 2.44587e-16
       Equation: "PotentialEquation"	RelError: 1.01300e-16	AbsError: 1.11032e-16
-    Region: "oxide"	RelError: 1.39309e-14	AbsError: 9.56082e-15
-      Equation: "PotentialEquation"	RelError: 1.39309e-14	AbsError: 9.56082e-15
+    Region: "oxide"	RelError: 1.39284e-14	AbsError: 9.55921e-15
+      Equation: "PotentialEquation"	RelError: 1.39284e-14	AbsError: 9.55921e-15
 Succeeded
-body	0.0	-4.766167188932764e-15	-1.4499245176778135e-13	-1.4975861895671412e-13
+body	0.0	-4.7661671889327615e-15	-1.4500144330499714e-13	-1.497676104939299e-13
 drain	0.5	3.0187837064933265	8.827025421179764e-17	3.0187837064933265
 gate	0.5	-2.1605240168889768e-12	-1.0802620084444884e-32	-2.1605240168889768e-12
-source	0.0	-3.0187837064929997	-1.5025102616181248e-17	-3.0187837064929997
+source	0.0	-3.0187837064929997	-1.5025102616181238e-17	-3.0187837064929997

@@ -79,17 +79,17 @@ Hole 0
 Total 0
 number of equations 44
 Iteration: 0
-  Device: "MyDevice"	RelError: 1.00000e+00	AbsError: 1.55074e+01
-    Region: "MyRegion"	RelError: 1.00000e+00	AbsError: 1.55074e+01
-      Equation: "ElectronContinuityEquation"	RelError: 1.55064e-16	AbsError: 1.55064e+01
+  Device: "MyDevice"	RelError: 1.00000e+00	AbsError: 1.49797e+01
+    Region: "MyRegion"	RelError: 1.00000e+00	AbsError: 1.49797e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.49787e-16	AbsError: 1.49787e+01
       Equation: "PotentialEquation"	RelError: 1.00000e+00	AbsError: 1.00000e-03
   Circuit: 	RelError: 1.00000e+00	AbsError: 6.40001e+02
 Iteration: 1
-  Device: "MyDevice"	RelError: 2.88202e-14	AbsError: 2.88463e+01
-    Region: "MyRegion"	RelError: 2.88202e-14	AbsError: 2.88463e+01
-      Equation: "ElectronContinuityEquation"	RelError: 2.88463e-16	AbsError: 2.88463e+01
-      Equation: "PotentialEquation"	RelError: 2.85318e-14	AbsError: 9.88945e-18
-  Circuit: 	RelError: 1.56627e-14	AbsError: 1.00241e-11
+  Device: "MyDevice"	RelError: 2.62892e-14	AbsError: 2.81536e+01
+    Region: "MyRegion"	RelError: 2.62892e-14	AbsError: 2.81536e+01
+      Equation: "ElectronContinuityEquation"	RelError: 2.81536e-16	AbsError: 2.81536e+01
+      Equation: "PotentialEquation"	RelError: 2.60077e-14	AbsError: 1.00567e-17
+  Circuit: 	RelError: 9.31633e-15	AbsError: 5.96245e-12
 Contact: top
 Electron 640
 Hole 0
@@ -100,11 +100,11 @@ Hole 0
 Total -640
 number of equations 44
 Iteration: 0
-  Device: "MyDevice"	RelError: 4.60226e-15	AbsError: 1.62814e+01
-    Region: "MyRegion"	RelError: 4.60226e-15	AbsError: 1.62814e+01
-      Equation: "ElectronContinuityEquation"	RelError: 1.62814e-16	AbsError: 1.62814e+01
-      Equation: "PotentialEquation"	RelError: 4.43944e-15	AbsError: 1.48821e-18
-  Circuit: 	RelError: 1.24151e-14	AbsError: 7.94564e-12
+  Device: "MyDevice"	RelError: 6.19039e-15	AbsError: 1.36112e+01
+    Region: "MyRegion"	RelError: 6.19039e-15	AbsError: 1.36112e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.36112e-16	AbsError: 1.36112e+01
+      Equation: "PotentialEquation"	RelError: 6.05428e-15	AbsError: 2.75420e-18
+  Circuit: 	RelError: 8.39826e-15	AbsError: 5.37489e-12
 Circuit output V1.I has equation 42.
 creating solution noise_V1.I_real with 2 nodes
 creating solution noise_V1.I_imag with 2 nodes

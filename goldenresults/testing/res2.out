@@ -304,13 +304,13 @@ Iteration: 0
       Equation: "ElectronContinuityEquation"	RelError: 1.91678e-21	AbsError: 1.91678e-05
       Equation: "PotentialEquation"	RelError: 1.00000e-01	AbsError: 5.00000e-03
 Iteration: 1
-  Device: "MyDevice"	RelError: 3.13221e-16	AbsError: 1.91653e-05
-    Region: "MySi1"	RelError: 9.63744e-17	AbsError: 1.30287e-05
+  Device: "MyDevice"	RelError: 2.65034e-16	AbsError: 1.91664e-05
+    Region: "MySi1"	RelError: 9.15557e-17	AbsError: 1.30287e-05
       Equation: "ElectronContinuityEquation"	RelError: 1.30287e-21	AbsError: 1.30287e-05
-      Equation: "PotentialEquation"	RelError: 9.63731e-17	AbsError: 8.67358e-18
-    Region: "MySi2"	RelError: 2.16847e-16	AbsError: 1.91653e-05
-      Equation: "ElectronContinuityEquation"	RelError: 1.91653e-21	AbsError: 1.91653e-05
-      Equation: "PotentialEquation"	RelError: 2.16845e-16	AbsError: 2.16845e-18
+      Equation: "PotentialEquation"	RelError: 9.15544e-17	AbsError: 8.23990e-18
+    Region: "MySi2"	RelError: 1.73479e-16	AbsError: 1.91664e-05
+      Equation: "ElectronContinuityEquation"	RelError: 1.91664e-21	AbsError: 1.91664e-05
+      Equation: "PotentialEquation"	RelError: 1.73477e-16	AbsError: 2.60208e-18
 Contact: top
 Electron 0.064
 Hole 0

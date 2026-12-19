@@ -35,13 +35,13 @@ Contact top in region solution with 25 nodes
 Adding interface dielectric_solution with 119, 119 nodes
 Adding interface dna_solution with 440, 440 nodes
 Device "disk" Region "dna" has 416 negative "ElementEdgeCouple" values in 416 out of 20652 triangle elements with a minimum length of -1.12821e-09, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "disk" Region "dna signed total volume: 2e-13 unsigned total volume: 2.00525e-13 total volume: 2e-13 signed_element_edge_couple: False
+Device "disk" Region "dna" signed total volume: 2e-13 unsigned total volume: 2.00525e-13 total volume: 2e-13 signed_element_edge_couple: False
 Volume dna 6.373529476563925e-20 2.0052545537930618e-13
 Device "disk" Region "dielectric" has 36 negative "ElementEdgeCouple" values in 36 out of 1597 triangle elements with a minimum length of -1.04921e-06, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "disk" Region "dielectric signed total volume: 1.1e-08 unsigned total volume: 1.10357e-08 total volume: 1.1e-08 signed_element_edge_couple: False
+Device "disk" Region "dielectric" signed total volume: 1.1e-08 unsigned total volume: 1.10357e-08 total volume: 1.1e-08 signed_element_edge_couple: False
 Volume dielectric 9.756678569823232e-12 1.103573397487795e-08
 Device "disk" Region "solution" has 430 negative "ElementEdgeCouple" values in 430 out of 20853 triangle elements with a minimum length of -1.06325e-06, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "disk" Region "solution signed total volume: 5.14998e-08 unsigned total volume: 5.16056e-08 total volume: 5.14998e-08 signed_element_edge_couple: False
+Device "disk" Region "solution" signed total volume: 5.14998e-08 unsigned total volume: 5.16056e-08 total volume: 5.14998e-08 signed_element_edge_couple: False
 Volume solution 3.977731347627853e-11 5.1605626090018564e-08
 number of equations 44103
 Iteration: 0
@@ -55,11 +55,11 @@ Iteration: 0
       Equation: "CationContinuityEquation"	RelError: 1.84536e-01	AbsError: 1.01149e+17
       Equation: "PotentialEquation"	RelError: 1.00000e+00	AbsError: 3.50000e+00
 Iteration: 1
-  Device: "disk"	RelError: 3.69133e+05	AbsError: 2.60274e+17
+  Device: "disk"	RelError: 3.69131e+05	AbsError: 2.60274e+17
     Region: "dielectric"	RelError: 4.41749e-01	AbsError: 3.66102e-02
       Equation: "PotentialEquation"	RelError: 4.41749e-01	AbsError: 3.66102e-02
-    Region: "dna"	RelError: 3.69114e+05	AbsError: 1.10945e-03
-      Equation: "PotentialEquation"	RelError: 3.69114e+05	AbsError: 1.10945e-03
+    Region: "dna"	RelError: 3.69112e+05	AbsError: 1.10945e-03
+      Equation: "PotentialEquation"	RelError: 3.69112e+05	AbsError: 1.10945e-03
     Region: "solution"	RelError: 1.82077e+01	AbsError: 2.60274e+17
       Equation: "AnionContinuityEquation"	RelError: 2.06683e-01	AbsError: 1.30487e+17
       Equation: "CationContinuityEquation"	RelError: 2.03357e-01	AbsError: 1.29787e+17
@@ -85,15 +85,15 @@ Iteration: 3
       Equation: "CationContinuityEquation"	RelError: 2.32459e-06	AbsError: 1.61018e+12
       Equation: "PotentialEquation"	RelError: 5.49642e-04	AbsError: 4.96317e-07
 Iteration: 4
-  Device: "disk"	RelError: 1.70927e-09	AbsError: 2.09754e+06
-    Region: "dielectric"	RelError: 1.43035e-12	AbsError: 2.41595e-13
-      Equation: "PotentialEquation"	RelError: 1.43035e-12	AbsError: 2.41595e-13
-    Region: "dna"	RelError: 1.55449e-09	AbsError: 1.02188e-14
-      Equation: "PotentialEquation"	RelError: 1.55449e-09	AbsError: 1.02188e-14
-    Region: "solution"	RelError: 1.53351e-10	AbsError: 2.09754e+06
-      Equation: "AnionContinuityEquation"	RelError: 1.88184e-12	AbsError: 1.07979e+06
-      Equation: "CationContinuityEquation"	RelError: 1.77401e-12	AbsError: 1.01774e+06
-      Equation: "PotentialEquation"	RelError: 1.49695e-10	AbsError: 2.41595e-13
+  Device: "disk"	RelError: 1.90991e-09	AbsError: 2.09906e+06
+    Region: "dielectric"	RelError: 1.81412e-12	AbsError: 2.41971e-13
+      Equation: "PotentialEquation"	RelError: 1.81412e-12	AbsError: 2.41971e-13
+    Region: "dna"	RelError: 1.73716e-09	AbsError: 1.08084e-14
+      Equation: "PotentialEquation"	RelError: 1.73716e-09	AbsError: 1.08084e-14
+    Region: "solution"	RelError: 1.70941e-10	AbsError: 2.09906e+06
+      Equation: "AnionContinuityEquation"	RelError: 1.88333e-12	AbsError: 1.08065e+06
+      Equation: "CationContinuityEquation"	RelError: 1.77517e-12	AbsError: 1.01841e+06
+      Equation: "PotentialEquation"	RelError: 1.67283e-10	AbsError: 2.41971e-13
 number of equations 44103
 Iteration: 0
   Device: "disk"	RelError: 3.33815e+03	AbsError: 1.34188e+19
@@ -157,21 +157,21 @@ Iteration: 5
       Equation: "PotentialEquation"	RelError: 7.07496e-03	AbsError: 3.29510e-05
 Iteration: 6
   Device: "disk"	RelError: 1.05482e-04	AbsError: 1.21070e+15
-    Region: "dielectric"	RelError: 6.25967e-10	AbsError: 1.17111e-12
-      Equation: "PotentialEquation"	RelError: 6.25967e-10	AbsError: 1.17111e-12
-    Region: "dna"	RelError: 1.21356e-08	AbsError: 3.20583e-09
-      Equation: "PotentialEquation"	RelError: 1.21356e-08	AbsError: 3.20583e-09
+    Region: "dielectric"	RelError: 6.25594e-10	AbsError: 1.17036e-12
+      Equation: "PotentialEquation"	RelError: 6.25594e-10	AbsError: 1.17036e-12
+    Region: "dna"	RelError: 1.21357e-08	AbsError: 3.20583e-09
+      Equation: "PotentialEquation"	RelError: 1.21357e-08	AbsError: 3.20583e-09
     Region: "solution"	RelError: 1.05469e-04	AbsError: 1.21070e+15
       Equation: "AnionContinuityEquation"	RelError: 4.68295e-07	AbsError: 1.21070e+15
       Equation: "CationContinuityEquation"	RelError: 1.04565e-04	AbsError: 3.66787e+09
-      Equation: "PotentialEquation"	RelError: 4.35710e-07	AbsError: 3.20583e-09
+      Equation: "PotentialEquation"	RelError: 4.35697e-07	AbsError: 3.20583e-09
 Iteration: 7
-  Device: "disk"	RelError: 2.16314e-11	AbsError: 3.72523e+07
-    Region: "dielectric"	RelError: 5.75513e-13	AbsError: 8.70305e-16
-      Equation: "PotentialEquation"	RelError: 5.75513e-13	AbsError: 8.70305e-16
-    Region: "dna"	RelError: 5.88324e-15	AbsError: 1.13957e-15
-      Equation: "PotentialEquation"	RelError: 5.88324e-15	AbsError: 1.13957e-15
-    Region: "solution"	RelError: 2.10500e-11	AbsError: 3.72523e+07
-      Equation: "AnionContinuityEquation"	RelError: 1.44088e-14	AbsError: 3.72516e+07
-      Equation: "CationContinuityEquation"	RelError: 7.22920e-12	AbsError: 7.76031e+02
-      Equation: "PotentialEquation"	RelError: 1.38064e-11	AbsError: 9.38194e-16
+  Device: "disk"	RelError: 1.65368e-11	AbsError: 3.75384e+07
+    Region: "dielectric"	RelError: 3.83526e-13	AbsError: 6.65425e-16
+      Equation: "PotentialEquation"	RelError: 3.83526e-13	AbsError: 6.65425e-16
+    Region: "dna"	RelError: 3.94040e-15	AbsError: 8.74701e-16
+      Equation: "PotentialEquation"	RelError: 3.94040e-15	AbsError: 8.74701e-16
+    Region: "solution"	RelError: 1.61494e-11	AbsError: 3.75384e+07
+      Equation: "AnionContinuityEquation"	RelError: 1.45194e-14	AbsError: 3.75375e+07
+      Equation: "CationContinuityEquation"	RelError: 7.22833e-12	AbsError: 8.47560e+02
+      Equation: "PotentialEquation"	RelError: 8.90651e-12	AbsError: 6.86706e-16

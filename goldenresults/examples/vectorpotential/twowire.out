@@ -31,11 +31,11 @@ Adding interface air_left with 62, 62 nodes
 Adding interface air_right with 62, 62 nodes
 number of equations 4634
 Device "twowire" Region "air" has 91 negative "ElementEdgeCouple" values in 91 out of 7689 triangle elements with a minimum length of -0.0864687, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "twowire" Region "air signed total volume: 399.937 unsigned total volume: 400.496 total volume: 399.937 signed_element_edge_couple: False
+Device "twowire" Region "air" signed total volume: 399.937 unsigned total volume: 400.496 total volume: 399.937 signed_element_edge_couple: False
 Device "twowire" Region "left" has 12 negative "ElementEdgeCouple" values in 12 out of 630 triangle elements with a minimum length of -0.000928005, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "twowire" Region "left signed total volume: 0.0313622 unsigned total volume: 0.0314144 total volume: 0.0313622 signed_element_edge_couple: False
+Device "twowire" Region "left" signed total volume: 0.0313622 unsigned total volume: 0.0314144 total volume: 0.0313622 signed_element_edge_couple: False
 Device "twowire" Region "right" has 6 negative "ElementEdgeCouple" values in 6 out of 624 triangle elements with a minimum length of -0.000485078, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "twowire" Region "right signed total volume: 0.0313622 unsigned total volume: 0.0313878 total volume: 0.0313622 signed_element_edge_couple: False
+Device "twowire" Region "right" signed total volume: 0.0313622 unsigned total volume: 0.0313878 total volume: 0.0313622 signed_element_edge_couple: False
 Iteration: 0
   Device: "twowire"	RelError: 3.00000e+00	AbsError: 9.59904e-03
     Region: "air"	RelError: 1.00000e+00	AbsError: 8.06505e-03
@@ -45,21 +45,21 @@ Iteration: 0
     Region: "right"	RelError: 1.00000e+00	AbsError: 9.49731e-03
       Equation: "Az_Equation"	RelError: 1.00000e+00	AbsError: 9.49731e-03
 Iteration: 1
-  Device: "twowire"	RelError: 3.35943e-10	AbsError: 3.33125e-16
-    Region: "air"	RelError: 3.35853e-10	AbsError: 3.25830e-16
-      Equation: "Az_Equation"	RelError: 3.35853e-10	AbsError: 3.25830e-16
-    Region: "left"	RelError: 5.25677e-14	AbsError: 3.33125e-16
-      Equation: "Az_Equation"	RelError: 5.25677e-14	AbsError: 3.33125e-16
-    Region: "right"	RelError: 3.71203e-14	AbsError: 2.03061e-16
-      Equation: "Az_Equation"	RelError: 3.71203e-14	AbsError: 2.03061e-16
+  Device: "twowire"	RelError: 3.38728e-10	AbsError: 3.38350e-16
+    Region: "air"	RelError: 3.38637e-10	AbsError: 3.29327e-16
+      Equation: "Az_Equation"	RelError: 3.38637e-10	AbsError: 3.29327e-16
+    Region: "left"	RelError: 5.30269e-14	AbsError: 3.38350e-16
+      Equation: "Az_Equation"	RelError: 5.30269e-14	AbsError: 3.38350e-16
+    Region: "right"	RelError: 3.75501e-14	AbsError: 2.05412e-16
+      Equation: "Az_Equation"	RelError: 3.75501e-14	AbsError: 2.05412e-16
 Iteration: 2
-  Device: "twowire"	RelError: 1.48155e-12	AbsError: 1.97944e-18
-    Region: "air"	RelError: 1.48103e-12	AbsError: 1.80926e-18
-      Equation: "Az_Equation"	RelError: 1.48103e-12	AbsError: 1.80926e-18
-    Region: "left"	RelError: 2.31954e-16	AbsError: 1.80926e-18
-      Equation: "Az_Equation"	RelError: 2.31954e-16	AbsError: 1.80926e-18
-    Region: "right"	RelError: 2.85822e-16	AbsError: 1.97944e-18
-      Equation: "Az_Equation"	RelError: 2.85822e-16	AbsError: 1.97944e-18
+  Device: "twowire"	RelError: 7.66660e-12	AbsError: 6.54654e-18
+    Region: "air"	RelError: 7.66444e-12	AbsError: 6.45106e-18
+      Equation: "Az_Equation"	RelError: 7.66444e-12	AbsError: 6.45106e-18
+    Region: "left"	RelError: 1.10780e-15	AbsError: 6.54654e-18
+      Equation: "Az_Equation"	RelError: 1.10780e-15	AbsError: 6.54654e-18
+    Region: "right"	RelError: 1.05237e-15	AbsError: 6.45106e-18
+      Equation: "Az_Equation"	RelError: 1.05237e-15	AbsError: 6.45106e-18
 ElementNodeVolume 2.002482e+02
 NodeVolume 4.004963e+02
 ElementNodeVolume 1.570720e-02

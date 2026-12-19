@@ -1,10 +1,10 @@
-Device "geo0" Region "si signed total volume: 6.4e-10 unsigned total volume: 6.4e-10 total volume: 6.4e-10 signed_element_edge_couple: True
+Device "geo0" Region "si" signed total volume: 6.4e-10 unsigned total volume: 6.4e-10 total volume: 6.4e-10 signed_element_edge_couple: True
 Device "geo1" Region "si" has 310 negative "ElementEdgeCouple" values in 310 out of 640 triangle elements with a minimum length of -2.39046e-07
-Device "geo1" Region "si signed total volume: 6.4e-10 unsigned total volume: 6.83006e-10 total volume: 6.4e-10 signed_element_edge_couple: True
+Device "geo1" Region "si" signed total volume: 6.4e-10 unsigned total volume: 6.83006e-10 total volume: 6.4e-10 signed_element_edge_couple: True
 Device "geo2" Region "si" has 401 negative "ElementEdgeCouple" values in 401 out of 640 triangle elements with a minimum length of -7.08058e-06
-Device "geo2" Region "si signed total volume: 6.4e-10 unsigned total volume: 1.20681e-09 total volume: 6.4e-10 signed_element_edge_couple: True
+Device "geo2" Region "si" signed total volume: 6.4e-10 unsigned total volume: 1.20681e-09 total volume: 6.4e-10 signed_element_edge_couple: True
 Device "geo3" Region "si" has 385 negative "ElementEdgeCouple" values in 385 out of 640 triangle elements with a minimum length of -1.41838e-05
-Device "geo3" Region "si signed total volume: 6.4e-10 unsigned total volume: 1.18401e-09 total volume: 6.4e-10 signed_element_edge_couple: True
+Device "geo3" Region "si" signed total volume: 6.4e-10 unsigned total volume: 1.18401e-09 total volume: 6.4e-10 signed_element_edge_couple: True
 
 Right-angle depletion widths at 0 / -1 / -2 V (um): 0.1334 / 0.2041 / 0.2563
 

@@ -15,8 +15,8 @@ uv python install 3.15
 uv venv venv --python 3.15 --clear
 venv\Scripts\activate
 uv pip install numpy mkl mpmath scipy
-uv pip install --target devsim_win64_2.13.0_abi3 devsim-2.13.0-cp39-abi3-win_amd64.whl
-run_tests.bat 2.13.0_abi3
+uv pip install --target devsim_win64_2.13.1_abi3 devsim-2.13.1-cp39-abi3-win_amd64.whl
+run_tests.bat 2.13.1_abi3
 uv pip freeze > requirements.txt
 ```
 
@@ -26,8 +26,8 @@ uv python install 3.15t
 uv venv venvt --python 3.15t --clear
 venvt\Scripts\activate
 uv pip install numpy mkl mpmath scipy
-uv pip install --target devsim_win64_2.13.0_abi3t devsim-2.13.0-cp315-abi3t-win_amd64.whl
-run_tests.bat 2.13.0_abi3t
+uv pip install --target devsim_win64_2.13.1_abi3t devsim-2.13.1-cp315-abi3t-win_amd64.whl
+run_tests.bat 2.13.1_abi3t
 ```
 
 Please note that results are sensitive to MKL version.  Please check `requirements.txt` or `goldenresults/testing/info.out` for version the tests were run on.

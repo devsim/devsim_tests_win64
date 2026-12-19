@@ -78,7 +78,7 @@ Iteration: 0
     Region: "MyRegion"	RelError: 2.58933e-04	AbsError: 1.00000e+04
       Equation: "ElectronContinuityEquation"	RelError: 1.00000e-12	AbsError: 1.00000e+04
       Equation: "PotentialEquation"	RelError: 2.58933e-04	AbsError: 2.59000e-14
-  Circuit: 	RelError: 3.47099e-19	AbsError: 3.47099e-29
+  Circuit: 	RelError: 2.83990e-19	AbsError: 2.83990e-29
 Iteration: 1
   Device: "MyDevice1"	RelError: 4.11750e-13	AbsError: 1.59018e-05
     Region: "MyRegion"	RelError: 4.11750e-13	AbsError: 1.59018e-05
@@ -88,9 +88,9 @@ Iteration: 1
     Region: "MyRegion"	RelError: 4.11750e-13	AbsError: 1.59018e-05
       Equation: "ElectronContinuityEquation"	RelError: 1.59018e-21	AbsError: 1.59018e-05
       Equation: "PotentialEquation"	RelError: 4.11750e-13	AbsError: 4.11856e-23
-  Circuit: 	RelError: 5.29052e-28	AbsError: 5.29052e-38
+  Circuit: 	RelError: 1.16838e-27	AbsError: 1.16838e-37
 Circuit Solution
-cnode1	-3.470987988262968e-29
+cnode1	-2.839899270479481e-29
 Contact: top
 Electron 0
 Hole 0
@@ -400,15 +400,15 @@ Iteration: 0
       Equation: "PotentialEquation"	RelError: 1.25000e-01	AbsError: 5.00000e-03
   Circuit: 	RelError: 1.25000e-01	AbsError: 5.00000e-03
 Iteration: 1
-  Device: "MyDevice1"	RelError: 1.39393e-15	AbsError: 1.71572e-05
-    Region: "MyRegion"	RelError: 1.39393e-15	AbsError: 1.71572e-05
+  Device: "MyDevice1"	RelError: 1.46169e-15	AbsError: 1.71572e-05
+    Region: "MyRegion"	RelError: 1.46169e-15	AbsError: 1.71572e-05
       Equation: "ElectronContinuityEquation"	RelError: 1.71572e-21	AbsError: 1.71572e-05
-      Equation: "PotentialEquation"	RelError: 1.39393e-15	AbsError: 6.13025e-17
-  Device: "MyDevice2"	RelError: 1.77340e-15	AbsError: 1.71590e-05
-    Region: "MyRegion"	RelError: 1.77340e-15	AbsError: 1.71590e-05
+      Equation: "PotentialEquation"	RelError: 1.46169e-15	AbsError: 6.36799e-17
+  Device: "MyDevice2"	RelError: 1.93152e-15	AbsError: 1.71590e-05
+    Region: "MyRegion"	RelError: 1.93152e-15	AbsError: 1.71590e-05
       Equation: "ElectronContinuityEquation"	RelError: 1.71590e-21	AbsError: 1.71590e-05
-      Equation: "PotentialEquation"	RelError: 1.77340e-15	AbsError: 5.57572e-17
-  Circuit: 	RelError: 1.39393e-15	AbsError: 5.57572e-17
+      Equation: "PotentialEquation"	RelError: 1.93151e-15	AbsError: 5.84677e-17
+  Circuit: 	RelError: 1.46169e-15	AbsError: 5.84677e-17
 Circuit Solution
 cnode1	3.999999999999999e-02
 Contact: top
@@ -444,10 +444,10 @@ Iteration: 1
     Region: "MyRegion"	RelError: 1.93171e-15	AbsError: 1.73246e-05
       Equation: "ElectronContinuityEquation"	RelError: 1.73246e-21	AbsError: 1.73246e-05
       Equation: "PotentialEquation"	RelError: 1.93171e-15	AbsError: 9.09735e-17
-  Device: "MyDevice2"	RelError: 2.43165e-15	AbsError: 1.73220e-05
-    Region: "MyRegion"	RelError: 2.43165e-15	AbsError: 1.73220e-05
+  Device: "MyDevice2"	RelError: 2.16060e-15	AbsError: 1.73220e-05
+    Region: "MyRegion"	RelError: 2.16060e-15	AbsError: 1.73220e-05
       Equation: "ElectronContinuityEquation"	RelError: 1.73220e-21	AbsError: 1.73220e-05
-      Equation: "PotentialEquation"	RelError: 2.43165e-15	AbsError: 8.69269e-17
+      Equation: "PotentialEquation"	RelError: 2.16060e-15	AbsError: 8.69269e-17
   Circuit: 	RelError: 1.93171e-15	AbsError: 8.69269e-17
 Circuit Solution
 cnode1	4.499999999999995e-02
@@ -480,15 +480,15 @@ Iteration: 0
       Equation: "PotentialEquation"	RelError: 1.00000e-01	AbsError: 5.00000e-03
   Circuit: 	RelError: 1.00000e-01	AbsError: 5.00000e-03
 Iteration: 1
-  Device: "MyDevice1"	RelError: 1.43052e-15	AbsError: 1.74866e-05
-    Region: "MyRegion"	RelError: 1.43052e-15	AbsError: 1.74866e-05
+  Device: "MyDevice1"	RelError: 1.32210e-15	AbsError: 1.74866e-05
+    Region: "MyRegion"	RelError: 1.32210e-15	AbsError: 1.74866e-05
       Equation: "ElectronContinuityEquation"	RelError: 1.74866e-21	AbsError: 1.74866e-05
-      Equation: "PotentialEquation"	RelError: 1.43052e-15	AbsError: 7.42398e-17
-  Device: "MyDevice2"	RelError: 1.66363e-15	AbsError: 1.74843e-05
-    Region: "MyRegion"	RelError: 1.66363e-15	AbsError: 1.74843e-05
+      Equation: "PotentialEquation"	RelError: 1.32210e-15	AbsError: 6.93609e-17
+  Device: "MyDevice2"	RelError: 1.50100e-15	AbsError: 1.74843e-05
+    Region: "MyRegion"	RelError: 1.50100e-15	AbsError: 1.74843e-05
       Equation: "ElectronContinuityEquation"	RelError: 1.74843e-21	AbsError: 1.74843e-05
-      Equation: "PotentialEquation"	RelError: 1.66363e-15	AbsError: 7.15261e-17
-  Circuit: 	RelError: 1.43052e-15	AbsError: 7.15261e-17
+      Equation: "PotentialEquation"	RelError: 1.50100e-15	AbsError: 6.61051e-17
+  Circuit: 	RelError: 1.32210e-15	AbsError: 6.61051e-17
 Circuit Solution
 cnode1	4.999999999999998e-02
 Contact: top

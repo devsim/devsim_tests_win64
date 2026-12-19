@@ -5,6 +5,6 @@
 "extended_precision"	True
 "license"	"Apache License, Version 2.0"
 "math_libraries"	('mkl_rt.3.dll',)
-"mkl_version"	"Intel(R) oneAPI Math Kernel Library Version 2026.2-Product Build 20260915 for Intel(R) 64 architecture applications"
-"version"	"2.13.0"
+"mkl_version"	"Intel(R) oneAPI Math Kernel Library Version 2026.3-Product Build 20261215 for Intel(R) 64 architecture applications"
+"version"	"2.13.1"
 "website"	"https://devsim.org"

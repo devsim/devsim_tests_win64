@@ -95,13 +95,13 @@ Adding interface bulk_oxide with 9, 9 nodes
 Interface gate_oxide gate oxide has 11 node pairs
 Adding interface gate_oxide with 11, 11 nodes
 Device "mymos" Region "air" has 71 negative "ElementEdgeCouple" values in 71 out of 1544 triangle elements with a minimum length of -1.15889e-35, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "mymos" Region "air signed total volume: 1.84404e-09 unsigned total volume: 1.84404e-09 total volume: 1.84404e-09 signed_element_edge_couple: False
+Device "mymos" Region "air" signed total volume: 1.84404e-09 unsigned total volume: 1.84404e-09 total volume: 1.84404e-09 signed_element_edge_couple: False
 Device "mymos" Region "bulk" has 417 negative "ElementEdgeCouple" values in 417 out of 4352 triangle elements with a minimum length of -1.04411e-35, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "mymos" Region "bulk signed total volume: 1e-08 unsigned total volume: 1e-08 total volume: 1e-08 signed_element_edge_couple: False
+Device "mymos" Region "bulk" signed total volume: 1e-08 unsigned total volume: 1e-08 total volume: 1e-08 signed_element_edge_couple: False
 Device "mymos" Region "gate" has 30 negative "ElementEdgeCouple" values in 30 out of 220 triangle elements with a minimum length of -5.87777e-37, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "mymos" Region "gate signed total volume: 1e-10 unsigned total volume: 1e-10 total volume: 1e-10 signed_element_edge_couple: False
+Device "mymos" Region "gate" signed total volume: 1e-10 unsigned total volume: 1e-10 total volume: 1e-10 signed_element_edge_couple: False
 Device "mymos" Region "oxide" has 23 negative "ElementEdgeCouple" values in 23 out of 220 triangle elements with a minimum length of -2.93932e-37, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
-Device "mymos" Region "oxide signed total volume: 1e-10 unsigned total volume: 1e-10 total volume: 1e-10 signed_element_edge_couple: False
+Device "mymos" Region "oxide" signed total volume: 1e-10 unsigned total volume: 1e-10 total volume: 1e-10 signed_element_edge_couple: False
 bulk body
 bulk drain
 gate gate
@@ -236,26 +236,26 @@ Iteration: 15
     Region: "oxide"	RelError: 9.86356e-12	AbsError: 3.97566e-12
       Equation: "PotentialEquation"	RelError: 9.86356e-12	AbsError: 3.97566e-12
 Iteration: 16
-  Device: "mymos"	RelError: 1.63035e-12	AbsError: 1.69600e-13
-    Region: "bulk"	RelError: 1.63002e-12	AbsError: 1.69600e-13
-      Equation: "PotentialEquation"	RelError: 1.63002e-12	AbsError: 1.69600e-13
+  Device: "mymos"	RelError: 1.63050e-12	AbsError: 1.69600e-13
+    Region: "bulk"	RelError: 1.63017e-12	AbsError: 1.69600e-13
+      Equation: "PotentialEquation"	RelError: 1.63017e-12	AbsError: 1.69600e-13
     Region: "gate"	RelError: 1.52080e-16	AbsError: 9.06496e-17
       Equation: "PotentialEquation"	RelError: 1.52080e-16	AbsError: 9.06496e-17
     Region: "oxide"	RelError: 1.80943e-16	AbsError: 1.06884e-16
       Equation: "PotentialEquation"	RelError: 1.80943e-16	AbsError: 1.06884e-16
 Iteration: 17
-  Device: "mymos"	RelError: 6.76012e-16	AbsError: 1.24295e-16
-    Region: "bulk"	RelError: 2.71417e-16	AbsError: 1.24295e-16
-      Equation: "PotentialEquation"	RelError: 2.71417e-16	AbsError: 1.24295e-16
+  Device: "mymos"	RelError: 6.76422e-16	AbsError: 1.24295e-16
+    Region: "bulk"	RelError: 2.71827e-16	AbsError: 1.24295e-16
+      Equation: "PotentialEquation"	RelError: 2.71827e-16	AbsError: 1.24295e-16
     Region: "gate"	RelError: 2.07551e-16	AbsError: 1.23716e-16
       Equation: "PotentialEquation"	RelError: 2.07551e-16	AbsError: 1.23716e-16
     Region: "oxide"	RelError: 1.97044e-16	AbsError: 1.17451e-16
       Equation: "PotentialEquation"	RelError: 1.97044e-16	AbsError: 1.17451e-16
 number of equations 2539
 Iteration: 0
-  Device: "mymos"	RelError: 5.46204e-16	AbsError: 1.22062e-16
-    Region: "bulk"	RelError: 2.41742e-16	AbsError: 1.22062e-16
-      Equation: "PotentialEquation"	RelError: 2.41742e-16	AbsError: 1.22062e-16
+  Device: "mymos"	RelError: 5.31992e-16	AbsError: 1.22062e-16
+    Region: "bulk"	RelError: 2.27530e-16	AbsError: 1.22062e-16
+      Equation: "PotentialEquation"	RelError: 2.27530e-16	AbsError: 1.22062e-16
     Region: "gate"	RelError: 1.24321e-16	AbsError: 7.41037e-17
       Equation: "PotentialEquation"	RelError: 1.24321e-16	AbsError: 7.41037e-17
     Region: "oxide"	RelError: 1.80141e-16	AbsError: 1.07156e-16
@@ -266,11 +266,11 @@ Warning: Replacing equation with equation of the same name.
 Region: bulk, Equation: PotentialEquation, Variable: Potential
 number of equations 7353
 Iteration: 0
-  Device: "mymos"	RelError: 2.79775e-14	AbsError: 4.78543e+05
-    Region: "bulk"	RelError: 1.79245e-14	AbsError: 8.51320e+04
-      Equation: "ElectronContinuityEquation"	RelError: 7.59664e-15	AbsError: 4.81379e+04
-      Equation: "HoleContinuityEquation"	RelError: 9.62988e-15	AbsError: 3.69942e+04
-      Equation: "PotentialEquation"	RelError: 6.97996e-16	AbsError: 1.27012e-16
+  Device: "mymos"	RelError: 2.78450e-14	AbsError: 4.78543e+05
+    Region: "bulk"	RelError: 1.77920e-14	AbsError: 8.51320e+04
+      Equation: "ElectronContinuityEquation"	RelError: 7.59631e-15	AbsError: 4.81379e+04
+      Equation: "HoleContinuityEquation"	RelError: 9.68932e-15	AbsError: 3.69942e+04
+      Equation: "PotentialEquation"	RelError: 5.06372e-16	AbsError: 1.27012e-16
     Region: "gate"	RelError: 9.90100e-15	AbsError: 4.78543e+05
       Equation: "ElectronContinuityEquation"	RelError: 4.78543e-15	AbsError: 4.78543e+05
       Equation: "HoleContinuityEquation"	RelError: 4.95974e-15	AbsError: 4.95974e-15

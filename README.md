@@ -1,6 +1,6 @@
 Windows 64 bit with Intel MKL
 
-Please see ``run_tests.bat``.
+Please see `run_tests.bat`.
 
 Results are sensitive to the CPU and system libraries that may be installed on your machine.
 
